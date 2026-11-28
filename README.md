@@ -1,3 +1,6 @@
+> [!WARNING]
+> Discontinued, the project has been abandoned since late 2025, and i have came to conclusion that continuing on development without rewrite doesn't make sense as the project was very unstable and i would consider it unplayable with how often it crashed. Since that i have made better project that for now isn't public but i might consider opening it to others. Its been in development since late 2025, and this time it's split into separate projects for each element (GC, Web API, Actual server-side logic). However i cannot tell the date i will release it, or if i will even do that.
+
 > [!IMPORTANT]
 > This branch is no longer in development, as i switched to <a href="https://github.com/Zordon1337/csgo-local/tree/sync-test">other branch</a> please use it, if you want the best experience 
 
